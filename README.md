@@ -1,5 +1,6 @@
-# ⚖️ LuminaryAI
 
+# ⚖️ LuminaryAI
+Demo Video Link : https://drive.google.com/file/d/1V1l5gcuC3AX3Omxg9PXHiasnlqEYcc-p/view
 > **Intelligent Legal Assistant for Indian Law**  
 > Making Indian law understandable, accessible, and intelligent — for lawyers, students, and everyone.
 
